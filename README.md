@@ -17,3 +17,5 @@ Uygulamayı Flutter ve Dart ile geliştirdik. [Proje deposu](https://github.com/
 ## Kül Dağı
 
 BugünNereye’nin oyun modülü için üç sezonluk bir macera tasarladım. Hikâyeyi ve karakterleri yazdım, oyuncuların dağı keşfederken karşılaşacağı görevleri planladım. Ana menü, bekleme lobisi ve karakter seçimi için ekran tasarımları hazırladım.
+
+<img width="2172" height="724" alt="clipboard" src="https://github.com/user-attachments/assets/78b50c59-d8d7-4f38-935c-2d6f45ba08c1" />
