@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:141827,60:30324C,100:88443B&height=180&text=Nisa%20Ya%C5%9Far&fontSize=52&fontColor=FFF4E9" alt="Nisa Yaşar" width="100%" />
+  <img src="https://github.com/user-attachments/assets/524b434e-08c6-4c2b-b14d-9f4797ea625b" alt="Nisa Yaşar · Bilgisayar Programcılığı ve Veri Analizi" width="100%" />
 </p>
 
 <h3 align="center">Bilgisayar Programcılığı öğrencisi · Excel ile veri analizi</h3>
@@ -22,6 +22,12 @@ Ekip projemiz BugünNereye’de hesap ve profil işlemleri, VİBE ve HERO X üze
 - **HERO X** — Görev takibi ve fotoğrafla görev kanıtı gönderme.
 
 Bu akışları uygulamada denedim ve sonuçları ekip README’sine ekledim. [Ekip katkıları ve test notları](https://github.com/duyguozkan/bugunnereye#readme)
+
+### Uygulamadan ekranlar
+
+| VİBE | HERO X | Dünyaya Açıl |
+| --- | --- | --- |
+| <img src="https://github.com/duyguozkan/bugunnereye/raw/HEAD/docs/screenshots/vibe.webp" alt="VİBE sosyal akışı" width="210"> | <img src="https://github.com/duyguozkan/bugunnereye/raw/HEAD/docs/screenshots/herox.webp" alt="HERO X görevleri" width="210"> | <img src="https://github.com/duyguozkan/bugunnereye/raw/HEAD/docs/screenshots/world-menu.webp" alt="Dünyaya Açıl keşif paylaşımı" width="210"> |
 
 ## Öne çıkan çalışmam · Kül Dağı
 
