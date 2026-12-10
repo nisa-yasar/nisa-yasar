@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/f8e83396-4de9-40de-bc3d-1a1037286ae7" alt="Nisa Yaşar" width="100%">
+<img src="https://github.com/user-attachments/assets/78b50c59-d8d7-4f38-935c-2d6f45ba08c1" alt="Nisa Yaşar · Excel ile veri analizi" width="100%">
 
 [LinkedIn](https://www.linkedin.com/in/nisa-ya%C5%9Far-aa0837441/) · [BugünNereye](#bugünnereye)
 
@@ -17,5 +17,3 @@ Uygulamayı Flutter ve Dart ile geliştirdik. [Proje deposu](https://github.com/
 ## Kül Dağı
 
 BugünNereye’nin oyun modülü için üç sezonluk bir macera tasarladım. Hikâyeyi ve karakterleri yazdım, oyuncuların dağı keşfederken karşılaşacağı görevleri planladım. Ana menü, bekleme lobisi ve karakter seçimi için ekran tasarımları hazırladım.
-
-<img width="2172" height="724" alt="clipboard" src="https://github.com/user-attachments/assets/78b50c59-d8d7-4f38-935c-2d6f45ba08c1" />
