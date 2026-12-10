@@ -1,24 +1,46 @@
-<img src="https://github.com/user-attachments/assets/7d726bef-54f8-4619-8eab-cdf7c15ba3e5" alt="Nisa Yaşar · Veri Analizi" width="100%">
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2221,100:1f4c3e&height=210&section=header&text=Nisa%20Ya%C5%9Far&fontSize=48&fontColor=f7f1df&animation=fadeIn&fontAlignY=38&desc=Bilgisayar%20Programc%C4%B1l%C4%B1%C4%9F%C4%B1%20%7C%20Bug%C3%BCnNereye%20%7C%20K%C3%BCl%20Da%C4%9F%C4%B1&descAlignY=66&descSize=15" alt="Nisa Yaşar — BugünNereye ve Kül Dağı" width="100%">
+</div>
 
-Bilgisayar Programcılığı okuyorum. Excel’le veri analizi öğreniyorum. Formüllerle hesaplama yapıyor, verileri filtreliyor ve grafik hazırlıyorum.
+<div align="center">
+  <a href="https://github.com/duyguozkan/bugunnereye">BugünNereye</a> ·
+  <a href="#kül-dağı">Kül Dağı</a> ·
+  <a href="https://www.linkedin.com/in/nisa-ya%C5%9Far-aa0837441/">LinkedIn</a>
+</div>
 
-[BugünNereye](https://github.com/duyguozkan/bugunnereye) · [Kül Dağı](#kül-dağı) · [LinkedIn](https://www.linkedin.com/in/nisa-ya%C5%9Far-aa0837441/)
+## Hakkımda
 
----
+Bilgisayar Programcılığı öğrencisiyim. **BugünNereye** mobil uygulamasında hesap ve profil işlemleri ile VİBE, HERO X ve Dünyaya Açıl akışlarına katkı sağlıyorum. Projenin oyun modülü için geliştirdiğim **Kül Dağı**; üç sezonluk hikâyesi, karakterleri, görevleri ve yatay mobil ekran tasarımları olan bir macera oyunu.
 
-## BugünNereye
+## Öne çıkan proje · BugünNereye
 
-BugünNereye, arkadaşlarımla Flutter ve Dart kullanarak geliştirdiğimiz bir mobil uygulama. Ben hesap ve profil işlemleriyle birlikte aşağıdaki ekranlarda yer alan akışlar üzerinde çalıştım. Uygulamada denediğim akışları ekip README’sine yazdım.
+Arkadaşlarımla Flutter ve Dart kullanarak geliştirdiğimiz sosyal keşif uygulaması. Profilimde, üzerinde çalıştığım akışlardan kısa önizlemeler var.
 
 | VİBE | HERO X | Dünyaya Açıl |
 | --- | --- | --- |
 | <img src="https://github.com/duyguozkan/bugunnereye/raw/HEAD/docs/screenshots/vibe.webp" alt="VİBE sosyal akışı" width="210"> | <img src="https://github.com/duyguozkan/bugunnereye/raw/HEAD/docs/screenshots/herox.webp" alt="HERO X görevleri" width="210"> | <img src="https://github.com/duyguozkan/bugunnereye/raw/HEAD/docs/screenshots/world-menu.webp" alt="Dünyaya Açıl keşif paylaşımı" width="210"> |
-| Hikâye ve paylaşım akışı | Göreve fotoğraflı kanıt gönderme | Fotoğraflı keşif paylaşımı |
+| Hikâye ve paylaşım akışları | Görev kanıtı gönderme | Fotoğraflı keşif paylaşımı |
+
+[BugünNereye GitHub deposunu görüntüle](https://github.com/duyguozkan/bugunnereye)
 
 ## Kül Dağı
 
-BugünNereye’nin oyun modülü için üç sezonluk bir macera tasarladım. Hikâyeyi ve karakterleri yazdım, oyuncuların dağı keşfederken karşılaşacağı görevleri planladım. Ana menü, bekleme lobisi ve karakter seçimi için ekran tasarımları hazırladım.
+**Dağın sırrını çöz.** BugünNereye’nin OYUN modülü için tasarladığım bu macerada oyuncular üç sezon boyunca dağı keşfediyor. Hikâyeyi ve karakterleri oluşturdum; görev akışını, ana menüyü, bekleme lobisini ve karakter seçimi ekranlarını hazırladım.
 
-<img src="https://github.com/user-attachments/assets/090473fd-9dca-43fc-b913-55a20b2dd530" alt="Kül Dağı oyununun ana menü tasarımı" width="100%">
+<img src="https://github.com/user-attachments/assets/090473fd-9dca-43fc-b913-55a20b2dd530" alt="Kül Dağı yatay mobil ana menü tasarımı" width="100%">
 
-*Kül Dağı için hazırladığım yatay mobil ana menü tasarımı.*
+## Teknolojiler
+
+<div>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Python-306998?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</div>
+
+---
+
+<div align="center">
+  <i>Yazılım geliştiriyor, oyun fikirlerini oynanabilir dünyalara dönüştürüyorum.</i>
+</div>
