@@ -1,16 +1,8 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/78b50c59-d8d7-4f38-935c-2d6f45ba08c1" alt="Nisa Yaşar · Excel ile veri analizi" width="100%">
-</p>
+<img src="https://github.com/user-attachments/assets/7d726bef-54f8-4619-8eab-cdf7c15ba3e5" alt="Nisa Yaşar · Veri Analizi" width="100%">
 
-<p align="center">
-  Bilgisayar Programcılığı okuyorum. Şu sıralar Excel’de formüllerle hesaplama yapmayı, verileri filtrelemeyi ve grafik hazırlamayı öğreniyorum.
-</p>
+Bilgisayar Programcılığı okuyorum. Excel’le veri analizi öğreniyorum. Formüllerle hesaplama yapıyor, verileri filtreliyor ve grafik hazırlıyorum.
 
-<p align="center">
-  <a href="https://github.com/duyguozkan/bugunnereye"><img src="https://img.shields.io/badge/Bug%C3%BCnNereye-Proje%20deposu-246747?style=flat-square&amp;logo=github&amp;logoColor=white" alt="BugünNereye proje deposu"></a>
-  <a href="#kül-dağı"><img src="https://img.shields.io/badge/K%C3%BCl%20Da%C4%9F%C4%B1-Oyun%20tasar%C4%B1m%C4%B1-496457?style=flat-square" alt="Kül Dağı oyun tasarımı"></a>
-  <a href="https://www.linkedin.com/in/nisa-ya%C5%9Far-aa0837441/"><img src="https://img.shields.io/badge/LinkedIn-Profili%20g%C3%B6r-40594D?style=flat-square" alt="LinkedIn profili"></a>
-</p>
+[BugünNereye](https://github.com/duyguozkan/bugunnereye) · [Kül Dağı](#kül-dağı) · [LinkedIn](https://www.linkedin.com/in/nisa-ya%C5%9Far-aa0837441/)
 
 ---
 
