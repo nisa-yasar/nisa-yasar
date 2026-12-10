@@ -1,8 +1,8 @@
-<img src="https://github.com/user-attachments/assets/35ce8374-4581-4b32-a39b-b51aa28ef5c8" alt="Nisa Yaşar" width="100%">
+<img src="https://github.com/user-attachments/assets/f8e83396-4de9-40de-bc3d-1a1037286ae7" alt="Nisa Yaşar" width="100%">
+
+[LinkedIn](https://www.linkedin.com/in/nisa-ya%C5%9Far-aa0837441/) · [BugünNereye](#bugünnereye)
 
 Bilgisayar Programcılığı okuyorum. Şu sıralar Excel’le veri analizi öğreniyorum. Formüllerle hesaplama yapıyor, verileri filtreliyor ve grafik hazırlıyorum.
-
-[LinkedIn](https://www.linkedin.com/in/nisa-ya%C5%9Far-aa0837441/)
 
 ## BugünNereye
 
