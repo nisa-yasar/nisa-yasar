@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=soft&color=0:141827,60:30324C,100:88443B&height=180&text=Nisa%20Ya%C5%9Far&fontSize=52&fontColor=FFF4E9" alt="Nisa Yaşar" width="100%" />
 </p>
 
-<h3 align="center">Bilgisayar Programcılığı öğrencisi · Mobil oyun tasarımı</h3>
+<h3 align="center">Bilgisayar Programcılığı öğrencisi · Excel ile veri analizi</h3>
 
 <p align="center">
   <a href="https://github.com/duyguozkan/bugunnereye">BugünNereye</a> ·
@@ -11,7 +11,17 @@
 
 ## Merhaba, ben Nisa!
 
-Ekipçe geliştirdiğimiz **BugünNereye** sosyal keşif uygulamasının **OYUN modülüne** katkı sağlıyorum. Oyun tasarımında en çok ilgimi çeken şey, bir hikâyeyi oyuncunun keşfedeceği mekânlara, görevlerine ve vereceği kararlara dönüştürmek.
+Bilgisayar Programcılığı okuyorum ve Excel’le veri analizi öğreniyorum. Formüllerle hesaplama yapıyor, verileri filtreliyor ve grafik hazırlıyorum.
+
+## BugünNereye’de neler yaptım?
+
+Ekip projemiz BugünNereye’de hesap ve profil işlemleri, VİBE ve HERO X üzerinde çalıştım.
+
+- **Hesap ve profil** — Kayıt, profil düzenleme, hesap güvenliği ve gizlilik.
+- **VİBE ve Dünyaya Açıl** — Sosyal akış, hikâyeler ve keşif paylaşımları.
+- **HERO X** — Görev takibi ve fotoğrafla görev kanıtı gönderme.
+
+Bu akışları uygulamada denedim ve sonuçları ekip README’sine ekledim. [Ekip katkıları ve test notları](https://github.com/duyguozkan/bugunnereye#readme)
 
 ## Öne çıkan çalışmam · Kül Dağı
 
