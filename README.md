@@ -1,4 +1,4 @@
-# Nisa Yaşar
+<img src="https://github.com/user-attachments/assets/35ce8374-4581-4b32-a39b-b51aa28ef5c8" alt="Nisa Yaşar" width="100%">
 
 Bilgisayar Programcılığı okuyorum. Şu sıralar Excel’le veri analizi öğreniyorum. Formüllerle hesaplama yapıyor, verileri filtreliyor ve grafik hazırlıyorum.
 
