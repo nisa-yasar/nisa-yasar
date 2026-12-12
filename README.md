@@ -10,15 +10,23 @@
 
 ## Hakkımda
 
-Bilgisayar Programcılığı öğrencisiyim; Flutter ve Dart ile mobil uygulama geliştirmeye, kullanıcı akışları ve arayüz deneyimleri oluşturmaya ilgi duyuyorum. **BugünNereye** projesinde hesap ve profil özellikleriyle VİBE, HERO X ve Dünyaya Açıl bölümlerinin geliştirilmesine katkı sağlıyorum. Bu profilimde çalıştığım uygulama alanlarından ekran örnekleri bulunuyor.
+Yozgat Bozok Üniversitesi’nde Bilgisayar Programcılığı ikinci sınıf öğrencisiyim. Flutter ve Dart ile mobil arayüzler geliştirirken uygulamanın sunucuyla nasıl iletişim kurduğunu ve verileri nasıl sakladığını da öğreniyorum.
 
-Yazılım geliştirme ile yaratıcı hikâye anlatımını bir araya getirmeyi seviyorum. **Kül Dağı** oyun modülü için üç sezonluk bir macera kurgusu geliştirdim; hikâye, karakterler, görev akışı, ana menü, karakter seçimi ve bekleme lobisi üzerinde çalıştım.
+*Uygulamayı ilk kez açan biri ne yapacağını anlayacak mı?* Bir ekranı tasarlarken kendime en sık sorduğum soru bu.
+
+Arkadaşlarımla geliştirdiğimiz **BugünNereye** projesinde ekibe liderlik ediyorum. Ekip içindeki görev dağılımını planlıyor ve geliştirme sürecini takip ediyorum. Tasarladığım ekranları ekibin geliştirdiği özelliklerle birleştirip Android cihazlarda deniyorum. BTK Akademi’de aldığım Flutter, proje yönetimi ve çevik proje yönetimi eğitimlerinde öğrendiklerimi burada uyguluyorum.
+
+Oyun tasarımında ise en çok oyuncuların aynı ipucundan nasıl farklı sonuçlar çıkarabileceği ilgimi çekiyor. Tasarladığım çok oyunculu **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** bölümünde yayımladım.
 
 ### About me in English
 
-I’m a Computer Programming student interested in building mobile apps with Flutter and Dart, designing user flows, and creating clear, engaging interfaces. In **BugünNereye**, I contribute to account and profile features, as well as the VİBE, HERO X, and Discover sections. This profile includes screenshots from the app areas I’ve worked on.
+I’m a second-year Computer Programming student at Yozgat Bozok University. I build mobile interfaces with Flutter and Dart. As I work on each screen, I’m also learning how an app communicates with a server and stores data.
 
-I also enjoy combining software development with creative storytelling. For the **Kül Dağı** game module, I developed a three-season adventure concept and worked on its story, characters, quest flow, main menu, character selection, and waiting lobby.
+*Will someone opening the app for the first time know what to do next?* That’s the question I ask myself most often when designing a screen.
+
+I lead the team behind **BugünNereye**, an app I’m building with friends. I plan task assignments and track our progress. I connect the screens I design to the features my teammates build and test them on Android devices. I’m applying what I learned in BTK Akademi courses on Flutter, project management, and agile project management.
+
+What I enjoy most about game design is how different players can draw different conclusions from the same clue. I designed **Malikâne Sakinleri**, a multiplayer game published in the app’s **OYUN** section.
 
 ## BugünNereye — Mobile App
 
