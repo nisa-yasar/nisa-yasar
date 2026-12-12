@@ -31,12 +31,16 @@ Arkadaşlarımla Flutter ve Dart kullanarak geliştirdiğimiz sosyal keşif uygu
 
 <img src="https://github.com/user-attachments/assets/090473fd-9dca-43fc-b913-55a20b2dd530" alt="OYUN modülü için yatay mobil ana menü tasarımı" width="100%">
 
-## Sertifikalar
+## 05 / Sertifikalar ve Eğitimler
 
-- [Proje Yönetimi](certificates/project-management.pdf) · 09.12.2025
-- [Flutter ile Mobil Uygulama Geliştirme](certificates/flutter-mobile-app-development.pdf) · 09.05.2026
-- [Çevik Proje Yönetimi](certificates/agile-project-management.pdf) · 10.12.2025
-- [Sistem Mühendisliği](certificates/systems-engineering.pdf) · 11.11.2026
+<div align="center"><strong>BTK AKADEMİ · EĞİTİM VE GELİŞİM</strong></div>
+
+|  |  |
+| --- | --- |
+| <div align="center"><a href="certificates/flutter-mobile-app-development.pdf"><img src="certificates/flutter-mobile-app-development.png" alt="Flutter ile Mobil Uygulama Geliştirme sertifikası" width="320"></a><br><strong>Flutter ile Mobil Uygulama Geliştirme</strong><br>09.05.2026</div> | <div align="center"><a href="certificates/systems-engineering.pdf"><img src="certificates/systems-engineering.png" alt="Sistem Mühendisliği sertifikası" width="320"></a><br><strong>Sistem Mühendisliği</strong><br>11.11.2026</div> |
+| <div align="center"><a href="certificates/project-management.pdf"><img src="certificates/project-management.png" alt="Proje Yönetimi sertifikası" width="320"></a><br><strong>Proje Yönetimi</strong><br>09.12.2025</div> | <div align="center"><a href="certificates/agile-project-management.pdf"><img src="certificates/agile-project-management.png" alt="Çevik Proje Yönetimi sertifikası" width="320"></a><br><strong>Çevik Proje Yönetimi</strong><br>10.12.2025</div> |
+
+<div align="center"><sub>Sertifika görsellerine tıklayarak tam boyutlu PDF’leri açabilirsiniz.</sub></div>
 
 ## Teknolojiler
 
