@@ -1,60 +1,60 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2221,100:1f4c3e&height=210&section=header&text=Nisa%20Ya%C5%9Far&fontSize=48&fontColor=f7f1df&animation=fadeIn&fontAlignY=38&desc=Bilgisayar%20Programc%C4%B1l%C4%B1%C4%9F%C4%B1%20%7C%20Bug%C3%BCnNereye%20%7C%20OYUN&descAlignY=66&descSize=15" alt="Nisa Yaşar — BugünNereye ve OYUN" width="100%">
+  <img src="assets/profile-banner.svg" alt="Nisa Yasar — Software Development, Mobile Apps, Game Design" width="100%">
 </div>
 
 <div align="center">
   <a href="https://github.com/duyguozkan/bugunnereye">BugünNereye</a> ·
-  <a href="#oyun">OYUN</a> ·
-  <a href="https://www.linkedin.com/in/nisa-ya%C5%9Far-aa0837441/">LinkedIn</a>
+  <a href="#game-design">Game Design</a> ·
+  <a href="https://www.linkedin.com/in/nisa-y%C5%9Far-aa0837441/">LinkedIn</a>
 </div>
 
-## Hakkımda
+## About Me
 
-Bilgisayar Programcılığı öğrencisiyim; Flutter ve Dart ile mobil uygulama geliştirmeye, kullanıcı akışları ve arayüz deneyimleri oluşturmaya ilgi duyuyorum. **BugünNereye** projesinde hesap ve profil işlemlerinin yanı sıra VİBE, HERO X ve Dünyaya Açıl bölümlerinin geliştirilmesine katkı sağlıyorum. Profilimde bu bölümlerden örnek ekranlar bulunuyor.
+I’m a Computer Programming student interested in building mobile apps with Flutter and Dart, designing user flows, and creating clear, engaging interfaces. In **BugünNereye**, I contribute to account and profile features, as well as the VİBE, HERO X, and Discover sections. This profile includes screenshots from the app areas I’ve worked on.
 
-Oyun geliştirme tarafında, BugünNereye’nin **OYUN** modülü için üç sezonluk bir macera kurgusu hazırladım. Hikâye ve karakterlerden görev akışlarına, ana menüden karakter seçimi ve bekleme lobisi ekranlarına kadar farklı parçalar üzerinde çalışıyorum. Yazılım geliştirme ile yaratıcı hikâye anlatımını bir araya getiren projeler üretmeyi seviyorum.
+I also enjoy combining software development with creative storytelling. For the **Kül Dağı** game module, I developed a three-season adventure concept and worked on its story, characters, quest flow, main menu, character selection, and waiting lobby.
 
-## BugünNereye Uygulaması
+## BugünNereye — Mobile App
 
-Arkadaşlarımla Flutter ve Dart kullanarak geliştirdiğimiz sosyal keşif uygulamasından ekranlar.
+A social discovery app built with Flutter and Dart alongside my teammates.
 
-<img src="assets/app-screenshots/bugunnereye-banner.png" alt="BugünNereye uygulama bannerı" width="100%">
+<img src="assets/app-screenshots/bugunnereye-banner.png" alt="BugünNereye app banner" width="100%">
 
 <table align="center">
   <tr>
-    <td width="33%"><img src="assets/app-screenshots/home-screen.png" alt="BugünNereye ana sayfa" width="100%"></td>
-    <td width="33%"><img src="assets/app-screenshots/discover-screens.png" alt="Dünyaya Açıl keşif ekranları" width="100%"></td>
-    <td width="33%"><img src="assets/app-screenshots/radar-map.png" alt="Radar ve harita ekranı" width="100%"></td>
+    <td width="33%"><img src="assets/app-screenshots/home-screen.png" alt="Home screen" width="100%"></td>
+    <td width="33%"><img src="assets/app-screenshots/dunyaya-acil.png" alt="Discover screen" width="100%"></td>
+    <td width="33%"><img src="assets/app-screenshots/radar-map.png" alt="Radar and map screen" width="100%"></td>
   </tr>
 </table>
 
 <table align="center">
   <tr>
-    <td width="50%"><img src="assets/app-screenshots/hero-x.png" alt="HERO X görevleri ekranı" width="100%"></td>
-    <td width="50%"><img src="assets/app-screenshots/vibe.png" alt="VİBE sosyal akış ekranı" width="100%"></td>
+    <td width="50%"><img src="assets/app-screenshots/hero-x.png" alt="HERO X quests screen" width="100%"></td>
+    <td width="50%"><img src="assets/app-screenshots/vibe.png" alt="VİBE social feed screen" width="100%"></td>
   </tr>
 </table>
 
-[BugünNereye GitHub deposunu görüntüle](https://github.com/duyguozkan/bugunnereye)
+[View the BugünNereye GitHub repository](https://github.com/duyguozkan/bugunnereye)
 
-## OYUN
+## Game Design
 
-**Dağın sırrını çöz.** BugünNereye’nin OYUN modülü için tasarladığım bu macerada oyuncular üç sezon boyunca dağı keşfediyor. Hikâye ve karakterleri oluşturdum; görev akışını, ana menüyü, bekleme lobisini ve karakter seçimi ekranlarını hazırladım.
+**Uncover the mountain’s secret.** **Kül Dağı** is a three-season survival adventure concept. I developed its story and characters and designed the quest flow, main menu, waiting lobby, and character selection screens.
 
-<img src="https://github.com/user-attachments/assets/090473fd-9dca-43fc-b913-55a20b2dd530" alt="OYUN modülü için yatay mobil ana menü tasarımı" width="100%">
+<img src="assets/app-screenshots/kul-dagi-game.jpeg" alt="Kül Dağı multiplayer survival game concept" width="100%">
 
-## 05 / Sertifikalar ve Eğitimler
+## Certificates & Training
 
-<div align="center"><strong>BTK AKADEMİ · EĞİTİM VE GELİŞİM</strong></div>
+<div align="center"><strong>BTK ACADEMY · LEARNING & DEVELOPMENT</strong></div>
 
 |  |  |
 | --- | --- |
-| <div align="center"><a href="certificates/flutter-mobile-app-development.pdf"><img src="certificates/flutter-mobile-app-development.png" alt="Flutter ile Mobil Uygulama Geliştirme sertifikası" width="320"></a><br><strong>Flutter ile Mobil Uygulama Geliştirme</strong><br>09.05.2026</div> | <div align="center"><a href="certificates/systems-engineering.pdf"><img src="certificates/systems-engineering.png" alt="Sistem Mühendisliği sertifikası" width="320"></a><br><strong>Sistem Mühendisliği</strong><br>11.11.2026</div> |
-| <div align="center"><a href="certificates/project-management.pdf"><img src="certificates/project-management.png" alt="Proje Yönetimi sertifikası" width="320"></a><br><strong>Proje Yönetimi</strong><br>09.12.2025</div> | <div align="center"><a href="certificates/agile-project-management.pdf"><img src="certificates/agile-project-management.png" alt="Çevik Proje Yönetimi sertifikası" width="320"></a><br><strong>Çevik Proje Yönetimi</strong><br>10.12.2025</div> |
+| <div align="center"><a href="certificates/flutter-mobile-app-development.pdf"><img src="certificates/flutter-mobile-app-development.png" alt="Flutter Mobile App Development certificate" width="320"></a><br><strong>Flutter Mobile App Development</strong><br>May 9, 2026</div> | <div align="center"><a href="certificates/systems-engineering.pdf"><img src="certificates/systems-engineering.png" alt="Systems Engineering certificate" width="320"></a><br><strong>Systems Engineering</strong><br>Nov 11, 2026</div> |
+| <div align="center"><a href="certificates/project-management.pdf"><img src="certificates/project-management.png" alt="Project Management certificate" width="320"></a><br><strong>Project Management</strong><br>Dec 9, 2025</div> | <div align="center"><a href="certificates/agile-project-management.pdf"><img src="certificates/agile-project-management.png" alt="Agile Project Management certificate" width="320"></a><br><strong>Agile Project Management</strong><br>Dec 10, 2025</div> |
 
-<div align="center"><sub>Sertifika görsellerine tıklayarak tam boyutlu PDF’leri açabilirsiniz.</sub></div>
+<div align="center"><sub>Click a certificate image to open the full PDF.</sub></div>
 
-## Teknolojiler
+## Technologies
 
 <div>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
@@ -67,5 +67,5 @@ Arkadaşlarımla Flutter ve Dart kullanarak geliştirdiğimiz sosyal keşif uygu
 ---
 
 <div align="center">
-  <i>Yazılım geliştiriyor, oyun fikirlerini oynanabilir dünyalara dönüştürüyorum.</i>
+  <i>Building software and turning game ideas into playable worlds.</i>
 </div>
