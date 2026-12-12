@@ -8,7 +8,13 @@
   <a href="https://www.linkedin.com/in/nisa-y%C5%9Far-aa0837441/">LinkedIn</a>
 </div>
 
-## About Me
+## Hakkımda
+
+Bilgisayar Programcılığı öğrencisiyim; Flutter ve Dart ile mobil uygulama geliştirmeye, kullanıcı akışları ve arayüz deneyimleri oluşturmaya ilgi duyuyorum. **BugünNereye** projesinde hesap ve profil özellikleriyle VİBE, HERO X ve Dünyaya Açıl bölümlerinin geliştirilmesine katkı sağlıyorum. Bu profilimde çalıştığım uygulama alanlarından ekran örnekleri bulunuyor.
+
+Yazılım geliştirme ile yaratıcı hikâye anlatımını bir araya getirmeyi seviyorum. **Kül Dağı** oyun modülü için üç sezonluk bir macera kurgusu geliştirdim; hikâye, karakterler, görev akışı, ana menü, karakter seçimi ve bekleme lobisi üzerinde çalıştım.
+
+### About me in English
 
 I’m a Computer Programming student interested in building mobile apps with Flutter and Dart, designing user flows, and creating clear, engaging interfaces. In **BugünNereye**, I contribute to account and profile features, as well as the VİBE, HERO X, and Discover sections. This profile includes screenshots from the app areas I’ve worked on.
 
