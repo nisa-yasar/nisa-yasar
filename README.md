@@ -1,16 +1,18 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2221,100:1f4c3e&height=210&section=header&text=Nisa%20Ya%C5%9Far&fontSize=48&fontColor=f7f1df&animation=fadeIn&fontAlignY=38&desc=Bilgisayar%20Programc%C4%B1l%C4%B1%C4%9F%C4%B1%20%7C%20Bug%C3%BCnNereye%20%7C%20K%C3%BCl%20Da%C4%9F%C4%B1&descAlignY=66&descSize=15" alt="Nisa Yaşar — BugünNereye ve Kül Dağı" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2221,100:1f4c3e&height=210&section=header&text=Nisa%20Ya%C5%9Far&fontSize=48&fontColor=f7f1df&animation=fadeIn&fontAlignY=38&desc=Bilgisayar%20Programc%C4%B1l%C4%B1%C4%9F%C4%B1%20%7C%20Bug%C3%BCnNereye%20%7C%20OYUN&descAlignY=66&descSize=15" alt="Nisa Yaşar — BugünNereye ve OYUN" width="100%">
 </div>
 
 <div align="center">
   <a href="https://github.com/duyguozkan/bugunnereye">BugünNereye</a> ·
-  <a href="#kül-dağı">Kül Dağı</a> ·
+  <a href="#oyun">OYUN</a> ·
   <a href="https://www.linkedin.com/in/nisa-ya%C5%9Far-aa0837441/">LinkedIn</a>
 </div>
 
 ## Hakkımda
 
-Bilgisayar Programcılığı öğrencisiyim. **BugünNereye** mobil uygulamasında hesap ve profil işlemleri ile VİBE, HERO X ve Dünyaya Açıl akışlarına katkı sağlıyorum. Projenin oyun modülü için geliştirdiğim **Kül Dağı**; üç sezonluk hikâyesi, karakterleri, görevleri ve yatay mobil ekran tasarımları olan bir macera oyunu.
+Bilgisayar Programcılığı öğrencisiyim; Flutter ve Dart ile mobil uygulama geliştirmeye, kullanıcı akışları ve arayüz deneyimleri oluşturmaya ilgi duyuyorum. **BugünNereye** projesinde hesap ve profil işlemlerinin yanı sıra VİBE, HERO X ve Dünyaya Açıl bölümlerinin geliştirilmesine katkı sağlıyorum. Profilimde bu bölümlerden örnek ekranlar bulunuyor.
+
+Oyun geliştirme tarafında, BugünNereye’nin **OYUN** modülü için üç sezonluk bir macera kurgusu hazırladım. Hikâye ve karakterlerden görev akışlarına, ana menüden karakter seçimi ve bekleme lobisi ekranlarına kadar farklı parçalar üzerinde çalışıyorum. Yazılım geliştirme ile yaratıcı hikâye anlatımını bir araya getiren projeler üretmeyi seviyorum.
 
 ## Öne çıkan proje · BugünNereye
 
@@ -23,11 +25,18 @@ Arkadaşlarımla Flutter ve Dart kullanarak geliştirdiğimiz sosyal keşif uygu
 
 [BugünNereye GitHub deposunu görüntüle](https://github.com/duyguozkan/bugunnereye)
 
-## Kül Dağı
+## OYUN
 
-**Dağın sırrını çöz.** BugünNereye’nin OYUN modülü için tasarladığım bu macerada oyuncular üç sezon boyunca dağı keşfediyor. Hikâyeyi ve karakterleri oluşturdum; görev akışını, ana menüyü, bekleme lobisini ve karakter seçimi ekranlarını hazırladım.
+**Dağın sırrını çöz.** BugünNereye’nin OYUN modülü için tasarladığım bu macerada oyuncular üç sezon boyunca dağı keşfediyor. Hikâye ve karakterleri oluşturdum; görev akışını, ana menüyü, bekleme lobisini ve karakter seçimi ekranlarını hazırladım.
 
-<img src="https://github.com/user-attachments/assets/090473fd-9dca-43fc-b913-55a20b2dd530" alt="Kül Dağı yatay mobil ana menü tasarımı" width="100%">
+<img src="https://github.com/user-attachments/assets/090473fd-9dca-43fc-b913-55a20b2dd530" alt="OYUN modülü için yatay mobil ana menü tasarımı" width="100%">
+
+## Sertifikalar
+
+- [Proje Yönetimi](certificates/project-management.pdf) · 09.12.2025
+- [Flutter ile Mobil Uygulama Geliştirme](certificates/flutter-mobile-app-development.pdf) · 09.05.2026
+- [Çevik Proje Yönetimi](certificates/agile-project-management.pdf) · 10.12.2025
+- [Sistem Mühendisliği](certificates/systems-engineering.pdf) · 11.11.2026
 
 ## Teknolojiler
 
