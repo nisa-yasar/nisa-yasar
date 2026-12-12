@@ -23,7 +23,7 @@ A social discovery app built with Flutter and Dart alongside my teammates.
 <table align="center">
   <tr>
     <td width="33%"><img src="assets/app-screenshots/home-screen.png" alt="Home screen" width="100%"></td>
-    <td width="33%"><img src="assets/app-screenshots/dunyaya-acil.png" alt="Discover screen" width="100%"></td>
+    <td width="33%"><img src="assets/dunyaya-acil.png" alt="Discover screen" width="100%"></td>
     <td width="33%"><img src="assets/app-screenshots/radar-map.png" alt="Radar and map screen" width="100%"></td>
   </tr>
 </table>
@@ -41,7 +41,7 @@ A social discovery app built with Flutter and Dart alongside my teammates.
 
 **Uncover the mountain’s secret.** **Kül Dağı** is a three-season survival adventure concept. I developed its story and characters and designed the quest flow, main menu, waiting lobby, and character selection screens.
 
-<img src="assets/app-screenshots/kul-dagi-game.jpeg" alt="Kül Dağı multiplayer survival game concept" width="100%">
+<img src="assets/kul-dagi-game.jpeg" alt="Kül Dağı multiplayer survival game concept" width="100%">
 
 ## Certificates & Training
 
