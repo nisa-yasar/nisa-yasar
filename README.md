@@ -14,14 +14,26 @@ Bilgisayar Programcılığı öğrencisiyim; Flutter ve Dart ile mobil uygulama 
 
 Oyun geliştirme tarafında, BugünNereye’nin **OYUN** modülü için üç sezonluk bir macera kurgusu hazırladım. Hikâye ve karakterlerden görev akışlarına, ana menüden karakter seçimi ve bekleme lobisi ekranlarına kadar farklı parçalar üzerinde çalışıyorum. Yazılım geliştirme ile yaratıcı hikâye anlatımını bir araya getiren projeler üretmeyi seviyorum.
 
-## Öne çıkan proje · BugünNereye
+## BugünNereye Uygulaması
 
-Arkadaşlarımla Flutter ve Dart kullanarak geliştirdiğimiz sosyal keşif uygulaması. Profilimde, üzerinde çalıştığım akışlardan kısa önizlemeler var.
+Arkadaşlarımla Flutter ve Dart kullanarak geliştirdiğimiz sosyal keşif uygulamasından ekranlar.
 
-| VİBE | HERO X | Dünyaya Açıl |
-| --- | --- | --- |
-| <img src="https://github.com/duyguozkan/bugunnereye/raw/HEAD/docs/screenshots/vibe.webp" alt="VİBE sosyal akışı" width="210"> | <img src="https://github.com/duyguozkan/bugunnereye/raw/HEAD/docs/screenshots/herox.webp" alt="HERO X görevleri" width="210"> | <img src="https://github.com/duyguozkan/bugunnereye/raw/HEAD/docs/screenshots/world-menu.webp" alt="Dünyaya Açıl keşif paylaşımı" width="210"> |
-| Hikâye ve paylaşım akışları | Görev kanıtı gönderme | Fotoğraflı keşif paylaşımı |
+<img src="assets/app-screenshots/bugunnereye-banner.png" alt="BugünNereye uygulama bannerı" width="100%">
+
+<table align="center">
+  <tr>
+    <td width="33%"><img src="assets/app-screenshots/home-screen.png" alt="BugünNereye ana sayfa" width="100%"></td>
+    <td width="33%"><img src="assets/app-screenshots/discover-screens.png" alt="Dünyaya Açıl keşif ekranları" width="100%"></td>
+    <td width="33%"><img src="assets/app-screenshots/radar-map.png" alt="Radar ve harita ekranı" width="100%"></td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td width="50%"><img src="assets/app-screenshots/hero-x.png" alt="HERO X görevleri ekranı" width="100%"></td>
+    <td width="50%"><img src="assets/app-screenshots/vibe.png" alt="VİBE sosyal akış ekranı" width="100%"></td>
+  </tr>
+</table>
 
 [BugünNereye GitHub deposunu görüntüle](https://github.com/duyguozkan/bugunnereye)
 
