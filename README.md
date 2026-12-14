@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Nisa Yasar — Software Development, Mobile Apps, Game Design" width="100%">
+  <img src="assets/profile-banner.svg" alt="Nisa Yaşar — Software Development, Mobile Apps, Game Design" width="100%">
 </div>
 
 <div align="center">
-  <a href="https://github.com/duyguozkan/bugunnereye">BugünNereye</a> ·
+  <a href="https://github.com/duyguozkan/bugunnereye-tanitim">BugünNereye</a> ·
   <a href="#game-design">Game Design</a> ·
-  <a href="https://www.linkedin.com/in/nisa-y%C5%9Far-aa0837441/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/nisa-yasar/">LinkedIn</a>
 </div>
 
 ## Hakkımda
@@ -14,9 +14,13 @@ Yozgat Bozok Üniversitesi’nde Bilgisayar Programcılığı ikinci sınıf ö�
 
 *Uygulamayı ilk kez açan biri ne yapacağını anlayacak mı?* Bir ekranı tasarlarken kendime en sık sorduğum soru bu.
 
-Arkadaşlarımla geliştirdiğimiz **BugünNereye** projesinde ekibe liderlik ediyorum. Ekip içindeki görev dağılımını planlıyor ve geliştirme sürecini takip ediyorum. Tasarladığım ekranları ekibin geliştirdiği özelliklerle birleştirip Android cihazlarda deniyorum. BTK Akademi’de aldığım Flutter, proje yönetimi ve çevik proje yönetimi eğitimlerinde öğrendiklerimi burada uyguluyorum.
+Arkadaşlarımla geliştirdiğimiz **BugünNereye** uygulamasında hesap güvenliği ve sosyal paylaşım özellikleri üzerinde çalışıyorum.
 
-Oyun tasarımında ise en çok oyuncuların aynı ipucundan nasıl farklı sonuçlar çıkarabileceği ilgimi çekiyor. Tasarladığım çok oyunculu **Malikâne Sakinleri** oyununu BugünNereye’nin **OYUN** bölümünde yayımladım.
+- **Hesap ve gizlilik** — Kayıt, e-posta doğrulama, parola sıfırlama, oturum yönetimi, iki adımlı doğrulama, veri dışa aktarma ve hesap silme. Engelleme ve şikâyet adımları da bu alanda.
+- **VİBE** — Profil düzenleme, rozet ve çerçeve gösterimi, Spotify profil kartı, gönderiler, yorumlar, tepkiler ve kaydedilen içerikler.
+- **Hikâyeler ve keşif** — Hikâyelerin görünürlüğü ve yanıtları, SİNYAL ve FREKANS için hikâye içeriği, VİBE’de etkinlik paylaşımı ve Dünyaya Açıl’da fotoğraflı keşiflerin yayın öncesi incelenmesi.
+
+Oyun tasarımında ise **Kül Dağı** için üç sezonluk bir hayatta kalma macerası kurguladım. Hikâyeyi ve karakterleri geliştirip görev akışını, ana menüyü, bekleme lobisini ve karakter seçim ekranını tasarladım.
 
 ### About me in English
 
@@ -24,9 +28,11 @@ I’m a second-year Computer Programming student at Yozgat Bozok University. I b
 
 *Will someone opening the app for the first time know what to do next?* That’s the question I ask myself most often when designing a screen.
 
-I lead the team behind **BugünNereye**, an app I’m building with friends. I plan task assignments and track our progress. I connect the screens I design to the features my teammates build and test them on Android devices. I’m applying what I learned in BTK Akademi courses on Flutter, project management, and agile project management.
+On **BugünNereye**, I work on account security, privacy and social sharing. My responsibilities include registration, email verification, password recovery, session management and two-step verification. I also work on account deletion, data export, blocking and reporting.
 
-What I enjoy most about game design is how different players can draw different conclusions from the same clue. I designed **Malikâne Sakinleri**, a multiplayer game published in the app’s **OYUN** section.
+For **VİBE**, I work on profiles, posts, comments, reactions and saved content. I also work on story visibility and replies, stories for SİNYAL and FREKANS, event sharing and the review of photo submissions for Dünyaya Açıl.
+
+I designed **Kül Dağı**, a survival adventure concept. You can find the story and interface designs below.
 
 ## BugünNereye — Mobile App
 
@@ -49,7 +55,7 @@ A social discovery app built with Flutter and Dart alongside my teammates.
   </tr>
 </table>
 
-[View the BugünNereye GitHub repository](https://github.com/duyguozkan/bugunnereye)
+[Explore BugünNereye and meet the team](https://github.com/duyguozkan/bugunnereye-tanitim)
 
 ## Game Design
 
