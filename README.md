@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/profile-banner.svg" alt="Nisa Yaşar — Software Development, Mobile Apps, Game Design" width="100%">
+  <img src="https://github.com/nisa-yasar/nisa-yasar/raw/83e47b36ddcfdf9f8b9df67284a751821cdf2ac0/assets/profile-banner.svg" alt="Nisa Yaşar — Software Development, Mobile Apps, Game Design" width="100%">
 </div>
 
 <div align="center">
